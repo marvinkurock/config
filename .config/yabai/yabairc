@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # layout
-yabai -m config layout bsp;
+yabai -m config layout float;
 yabai -m config --space 4 layout float;
 yabai -m config window_gap 0;
 yabai -m config top_padding    0;
